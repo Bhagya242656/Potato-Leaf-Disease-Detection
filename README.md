@@ -120,4 +120,3 @@ The app will open automatically in your browser at `http://localhost:8501`.
 - B.Tech CSE Student | Built during 2nd Year AICTE Virtual Internship
 - GitHub: [@Bhagya242656](https://github.com/Bhagya242656)
 - Repository: [Potato-Leaf-Disease-Detection](https://github.com/Bhagya242656/Potato-Leaf-Disease-Detection)
--
