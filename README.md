@@ -1,25 +1,75 @@
-# AICTE_Internship_potato_project
-This project uses computer vision to detect diseases in potato leaves, enabling early intervention and improved crop yields.
+# 🥔 Potato Leaf Disease Detection
 
-## Key Features
+![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-Deep%20Learning-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 
-* Detects common potato leaf diseases such as Early Blight and Late Blight.
-* Employs a Convolutional Neural Network (CNN) model, specifically ResNet50, for accurate image classification.  
-* Provides image-based detection for ease of use.
+An end-to-end **Deep Learning & Computer Vision** web application built with **TensorFlow/Keras** and **Streamlit** to automatically classify potato leaf images and detect diseases early for sustainable agriculture.
 
-## Getting Started
+---
 
- * Install requirements:
-   pip install -r requirements.txt  # Create requirements.txt: `pip freeze > requirements.txt`
+## 📌 Project Overview
 
- ## Datasets:
-This project utilizes the PlantVillage  dataset, a publicly available resource containing images of various plant leaves, including potato leaves, categorized by disease. 
+Potato crops are highly susceptible to foliar diseases such as **Early Blight** and **Late Blight**, which can cause severe yield loss if not identified in time. Manual inspection is slow and error-prone. This application uses a custom-trained **Convolutional Neural Network (CNN)** to analyze uploaded leaf images and return instant disease predictions through an easy-to-use web interface.
 
-## Model:
-A pre-trained ResNet50 model was fine-tuned on the potato leaf dataset to achieve optimal disease classification accuracy.  
+---
 
-## Usage:
-The detect.py script accepts the following command-line arguments:
- * --image path/to/image.jpg:  Path to the image file for disease detection.
- * --video path/to/video.mp4: Path to the video file for disease detection.
- * --camera: Use the webcam for real-time disease detection.
+## ✨ Key Features
+
+- **Instant Disease Classification:** Upload any potato leaf image (`.jpg`, `.png`, `.webp`) and receive real-time predictions.
+- **Image Preview:** Inspect the uploaded leaf image directly inside the app before running prediction.
+- **Deep Learning Backend:** Powered by a trained CNN model (`trained_plant_disease_model.keras`) built on **128 × 128** RGB image inputs.
+- **Interactive UI:** Clean, responsive interface built with **Streamlit** including visual feedback animations.
+- **Ready-to-Deploy Setup:** Includes pre-trained model weights, training notebook, and dependency configuration.
+
+---
+
+## 🏷️ Supported Classes
+
+The model is trained on the **Potato** subset of the **Kaggle PlantVillage** dataset and classifies images into three categories:
+
+| Class Name | Condition | Description |
+| :--- | :--- | :--- |
+| `Potato___Early_blight` | Early Blight | Fungal infection characterized by dark concentric rings on older leaves. |
+| `Potato___Late_blight` | Late Blight | Fast-spreading disease causing dark, water-soaked lesions on foliage. |
+| `Potato___healthy` | Healthy Leaf | Normal, green potato leaf free from visible fungal or bacterial damage. |
+
+---
+
+## 🧠 Model Architecture & Training
+
+- **Framework:** TensorFlow / Keras (`Sequential` API)
+- **Input Size:** `128 × 128 × 3` (RGB images, normalized via `Rescaling(1./255)`)
+- **Architecture:**
+  - `Conv2D(32, 3×3, ReLU)` → `MaxPooling2D`
+  - `Conv2D(64, 3×3, ReLU)` → `MaxPooling2D`
+  - `Flatten` → `Dense(64, ReLU)` → `Dense(3, Softmax)`
+- **Optimizer & Loss:** Adam Optimizer | Categorical Cross-Entropy
+- **Train / Validation Split:** 80% Training / 20% Validation
+- **Saved Model:** `trained_plant_disease_model.keras`
+
+---
+
+## 🛠️ Tech Stack
+
+- **Language:** Python
+- **Deep Learning & ML:** TensorFlow, Keras
+- **Web Framework:** Streamlit
+- **Dataset:** [PlantVillage Dataset (Kaggle)](https://www.kaggle.com/datasets/arjuntejaswi/plant-village)
+- **Training Environment:** Google Colab (T4 GPU)
+- **Version Control:** Git & GitHub
+
+---
+
+## 📂 Project Structure
+
+```text
+Potato-Leaf-Disease-Detection/
+├── trained_plant_disease_model.keras   # Trained CNN model weights
+├── webpy.py                            # Main Streamlit web application
+├── Train_potato_disease.ipynb          # Model training notebook
+├── requirements.txt                    # Python dependencies
+├── Diseases.png                        # Reference banner image
+└── README.md                           # Project documentation
