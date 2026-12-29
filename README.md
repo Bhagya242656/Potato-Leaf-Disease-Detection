@@ -6,7 +6,7 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 
-An end-to-end **Deep Learning & Computer Vision** web application built with **TensorFlow/Keras** and **Streamlit** to automatically classify potato leaf images and detect diseases early for sustainable agriculture.
+An end-to-end **Deep Learning & Computer Vision** web application built with **TensorFlow/Keras** and **Streamlit** to automatically classify potato leaf images and detect diseases early for sustainable agriculture. Developed as a **2nd-year B.Tech AICTE Virtual Internship project**.
 
 ---
 
@@ -73,3 +73,51 @@ Potato-Leaf-Disease-Detection/
 ├── requirements.txt                    # Python dependencies
 ├── Diseases.png                        # Reference banner image
 └── README.md                           # Project documentation
+```
+
+---
+
+## 🚀 How to Run Locally
+
+### 1. Clone the repository
+```bash
+git clone [https://github.com/Bhagya242656/Potato-Leaf-Disease-Detection.git](https://github.com/Bhagya242656/Potato-Leaf-Disease-Detection.git)
+cd Potato-Leaf-Disease-Detection
+```
+
+### 2. Create and activate a virtual environment
+**On Windows (PowerShell):**
+```powershell
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+```
+
+### 3. Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Launch the Streamlit application
+```bash
+streamlit run webpy.py
+```
+The app will open automatically in your browser at `http://localhost:8501`.
+
+---
+
+## 🔮 Future Enhancements
+
+- Display **prediction confidence percentages** alongside the predicted class.
+- Add **treatment and prevention recommendations** tailored to Early Blight and Late Blight.
+- Support **batch image uploads** for analyzing multiple leaves at once.
+- Deploy the live web app on **Streamlit Community Cloud** or **Hugging Face Spaces**.
+
+---
+
+## 👩‍💻 Author
+
+**Bhagya Sri Ellapu**
+- B.Tech CSE Student | Built during 2nd Year AICTE Virtual Internship
+- GitHub: [@Bhagya242656](https://github.com/Bhagya242656)
+- Repository: [Potato-Leaf-Disease-Detection](https://github.com/Bhagya242656/Potato-Leaf-Disease-Detection)
+-
