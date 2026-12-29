@@ -24,7 +24,7 @@ elif(app_mode=='Disease Recognition'):
 
 test_image= st.file_uploader('Choose an image:')
 if(st.button('Show Image')):
-    st.image(test_image,use_column_width='stretch')
+    st.image(test_image,width='stretch')
 
 if (st.button('Predict')):
     st.snow()
