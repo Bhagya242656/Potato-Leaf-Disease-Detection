@@ -81,7 +81,7 @@ Potato-Leaf-Disease-Detection/
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/Bhagya242656/Potato-Leaf-Disease-Detection.git](https://github.com/Bhagya242656/Potato-Leaf-Disease-Detection.git)
+git clone https://github.com/Bhagya242656/Potato-Leaf-Disease-Detection.git](https://github.com/Bhagya242656/Potato-Leaf-Disease-Detection.git
 cd Potato-Leaf-Disease-Detection
 ```
 
